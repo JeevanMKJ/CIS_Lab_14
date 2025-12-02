@@ -1,0 +1,16 @@
+# Build directories
+cmake-build-*/
+build/
+
+# IDE files
+.idea/
+.vscode/
+
+# Compiled binaries
+RPG
+*.o
+*.out
+*.exe
+
+# macOS
+.DS_Store
